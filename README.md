@@ -6,6 +6,12 @@ This collaborative machine learning project investigates hotel booking cancellat
 
 The project explores how predictive analytics can support informed decision-making within the hospitality industry.
 
+## Project Motivation
+
+The hotel booking dataset was assigned to all groups in our Statistical Machine Learning course as part of a class-wide Kaggle competition. Our goal was to develop a classification model that achieved the highest possible ROC-AUC score.
+
+The competition gave us an opportunity to apply what we learned throughout the course, experiment with different modeling techniques, and see how our decisions affected predictive performance.
+
 ## Dataset
 
 - Total observations: 3,544
@@ -144,6 +150,16 @@ The technical report contains computationally intensive model tuning and ensembl
 - Ensemble experiments require additional independent validation.
 - Relationships between booking characteristics and cancellations do not establish causation.
 - The project was developed for academic purposes and has not been deployed in a production environment.
+
+## Challenges and Lessons Learned
+
+One of the biggest challenges was figuring out which combination of feature engineering, cross-validation, and model tuning would improve our ROC-AUC score. Once we achieved a relatively good score, it became increasingly difficult to make changes that resulted in meaningful improvements.
+
+Something our professor taught us was that sometimes it is okay to stop optimizing a model when repeated attempts produce little improvement. A higher score is not always worth the additional time and effort.
+
+Going into the project, I expected gradient boosted trees and random forests to perform better than KNN and logistic regression. What surprised me was the potential of combining predictions from gradient boosting and random forests rather than relying on a single model.
+
+Overall, this project helped me better understand how machine learning models are trained and optimized. I learned how interconnected feature engineering, cross-validation, hyperparameter tuning, and ensemble methods are, and how decisions in one area can influence overall model performance.
 
 ## Contributors
 
